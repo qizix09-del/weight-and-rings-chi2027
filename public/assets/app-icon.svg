@@ -1,44 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <title>Weight &amp; Rings</title>
+  <title>Weight &amp; Rings — CHI 2027</title>
   <defs>
-    <linearGradient id="limestone" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F7F4EC"/>
-      <stop offset="1" stop-color="#ECE6D6"/>
-    </linearGradient>
-    <filter id="terrace-shadow" x="-8%" y="-28%" width="116%" height="166%" color-interpolation-filters="sRGB">
-      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#193D32" flood-opacity=".14"/>
-    </filter>
+    <clipPath id="pebble">
+      <path d="M139 256C141 229 156 204 179 180C199 159 226 147 251 146C281 145 306 156 328 174C352 193 371 213 374 239C378 266 368 290 344 304C323 316 296 320 264 319C231 320 200 318 174 310C148 303 136 283 139 256Z"/>
+    </clipPath>
   </defs>
 
-  <path d="M0 0h512v512H0z" fill="url(#limestone)"/>
-  <rect x="1.5" y="1.5" width="509" height="509" fill="none" stroke="#DCD5C4" stroke-width="3"/>
+  <path d="M0 0h512v512H0z" fill="#FFFFFF"/>
 
-  <rect x="124" y="116" width="50" height="280" rx="8" fill="#193D32"/>
-  <rect x="150" y="146" width="154" height="42" rx="7" fill="#9BBFB0" filter="url(#terrace-shadow)"/>
-  <rect x="150" y="210" width="228" height="48" rx="7" fill="#D9A132" filter="url(#terrace-shadow)"/>
-  <rect x="150" y="280" width="184" height="44" rx="7" fill="#C2AC8E" filter="url(#terrace-shadow)"/>
+  <g clip-path="url(#pebble)">
+    <path d="M128 137H388V329H128Z" fill="#7FB382"/>
+    <path d="M142 135H378V212C350 211 317 212 287 224C276 228 269 231 264 236C248 245 235 250 217 247C190 243 176 223 148 227Z" fill="#DEC268"/>
+    <path d="M280 141C306 152 323 169 332 191C342 213 318 215 291 223C278 226 269 230 264 236C247 252 253 263 269 274C284 285 289 307 283 328H387V139Z" fill="#86C1D8"/>
 
-  <g fill="none" stroke-linecap="round">
-    <path d="M358.321 175.751A72 72 0 0 1 357.298 292.979" stroke="#193D32" stroke-width="2.5" stroke-opacity=".48"/>
-    <path d="M363 152.594A94 94 0 0 1 361.572 316.214" stroke="#D49B2A" stroke-width="3.5"/>
-    <path d="M368.663 130.643A116 116 0 0 1 370.459 336.422" stroke="#193D32" stroke-width="2.5" stroke-opacity=".64"/>
-  </g>
-  <g fill="none" stroke="#193D32" stroke-width="2" stroke-linecap="round" opacity=".60">
-    <path d="M439 234h6" transform="rotate(-60 316 234)"/>
-    <path d="M439 234h6" transform="rotate(-48 316 234)"/>
-    <path d="M439 234h6" transform="rotate(-36 316 234)"/>
-    <path d="M439 234h6" transform="rotate(-24 316 234)"/>
-    <path d="M439 234h6" transform="rotate(-12 316 234)"/>
-    <path d="M436 234h9" stroke="#D49B2A"/>
-    <path d="M439 234h6" transform="rotate(12 316 234)"/>
-    <path d="M439 234h6" transform="rotate(24 316 234)"/>
-    <path d="M439 234h6" transform="rotate(36 316 234)"/>
-    <path d="M439 234h6" transform="rotate(48 316 234)"/>
-    <path d="M439 234h6" transform="rotate(60 316 234)"/>
+    <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M148 227C176 223 190 243 217 247C235 250 248 245 264 236C269 230 278 226 291 223C318 215 342 213 332 191C323 169 306 152 280 141" stroke-width="7.4"/>
+      <path d="M264 236C247 252 253 263 269 274C284 285 289 307 283 328" stroke-width="7.4"/>
+
+      <path d="M294 213C280 227 253 233 227 226C200 220 185 204 196 185C207 165 235 158 259 166C282 174 287 191 273 206C261 219 238 220 221 209C207 201 210 185 225 179C242 173 260 179 264 191C268 204 256 211 242 209C229 208 222 201 226 193" stroke-width="4.5"/>
+
+      <path d="M150 294C165 284 171 276 188 275C198 274 208 278 215 272C220 269 220 262 225 259C229 256 234 257 241 257" stroke-width="5.1"/>
+      <path d="M191 320C199 311 202 303 214 301C223 299 235 301 242 295C245 292 244 288 246 285" stroke-width="4.5"/>
+
+      <path d="M306 311C302 285 311 256 327 244C334 239 342 241 348 250C356 263 358 280 354 296" stroke-width="5.4"/>
+    </g>
   </g>
 
-  <g fill="#8FB5A6">
-    <rect x="187" y="372" width="67" height="4" rx="2"/>
-    <rect x="198" y="383" width="38" height="4" rx="2"/>
+  <g fill="none" stroke="#DEC268" stroke-width="3.2" stroke-linecap="round">
+    <path d="M198 149L192 143M214 140L211 132M233 135L232 126M253 134L255 125M273 138L278 131M291 145L297 140"/>
+  </g>
+
+  <g aria-label="CHI 2027" fill="none" stroke="#6B6238" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M167 350C158 340 150 347 145 358C139 370 140 382 150 386C157 389 164 383 169 377"/>
+    <path d="M188 346C186 355 185 370 182 386M211 344C208 355 207 370 205 383M184 367C192 364 201 365 208 363"/>
+    <path d="M226 350Q235 348 242 347M236 349C233 359 231 372 228 382M221 383Q230 382 238 382"/>
+    <path d="M259 357C263 349 274 344 281 350C289 357 279 368 271 375L258 386C269 384 280 382 287 384"/>
+    <path d="M312 348C322 348 320 365 314 375C309 383 300 387 296 382C291 376 294 364 300 355C304 350 308 348 312 348Z"/>
+    <path d="M325 357C328 350 337 347 343 352C353 361 333 374 325 384C333 382 343 382 351 384"/>
+    <path d="M358 350C365 351 375 346 380 348C376 356 368 364 361 386M359 367Q364 366 369 366"/>
   </g>
 </svg>
