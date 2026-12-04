@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <title>Weight &amp; Rings — CHI 2027</title>
-  <desc>A cantilevered building with timber growth rings and a falling stream.</desc>
+  <desc>A cantilevered building with a right-facing profile, growth rings and a falling stream.</desc>
 
   <path d="M0 0h512v512H0z" fill="#FFFFFF"/>
 
-  <!-- A continuous elevation: stone chimney, staggered balconies and creek ledge. -->
-  <path d="M182 147Q182 139 190 139H225Q234 139 234 147V176H346Q354 176 354 184V200Q354 207 346 207H326V235H346Q354 235 354 243V255Q354 262 346 262H330V276H370Q379 276 379 284V299Q379 307 370 307H313V324Q313 337 302 337H151Q143 337 143 330V316Q143 308 151 308H181V255H144Q136 255 136 247V234Q136 225 145 225H182Z" fill="#243C66"/>
+  <!-- The face profile occupies the span between the two long cantilevers. -->
+  <path d="M182 147Q182 139 190 139H225Q234 139 234 147V176H346Q354 176 354 184V200Q354 207 346 207H332V217C332 225 338 229 347 234L366 244Q372 248 368 253Q365 257 356 257H342Q337 257 336 262L337 266Q344 266 346 270Q346 273 340 275Q345 277 343 281Q341 285 334 285Q334 293 323 295H370Q379 295 379 303V315Q379 323 370 323H313V337Q313 350 302 350H151Q143 350 143 343V329Q143 321 151 321H181V255H144Q136 255 136 247V234Q136 225 145 225H182Z" fill="#243C66"/>
 
   <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
     <path d="M194 157H219M194 174H218" stroke-width="3.5"/>
-    <path d="M196 197H339M150 242H205M207 291H363" stroke-width="5.8"/>
-    <path d="M193 259H207M193 278H207" stroke-width="3.5"/>
+    <path d="M196 197H339M150 242H205M207 312H363" stroke-width="5.8"/>
+    <path d="M193 263H207M193 282H207M305 226Q313 221 322 225" stroke-width="3.8"/>
   </g>
 
   <!-- Timber contours make a shallow curve inside the cantilever span. -->
   <g fill="none" stroke="#F4B128" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M336 250H288C278 250 277 242 276 234C273 218 261 209 247 210C230 212 220 226 220 242C220 258 232 269 245 270" stroke-width="6"/>
+    <path d="M327 250H288C278 250 277 242 276 234C273 218 261 209 247 210C230 212 220 226 220 242C220 258 232 269 245 270" stroke-width="6"/>
     <path d="M233 244C232 232 241 222 250 222C259 222 266 231 265 240C264 249 257 254 250 254" stroke-width="4.8"/>
     <path d="M242 240C242 236 246 232 250 233C254 234 255 238 253 241" stroke-width="4.3"/>
   </g>
 
-  <path d="M269 306C267 314 262 317 251 319C239 321 233 325 224 327H177M244 329H288" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M269 325C267 331 261 333 251 335C241 337 234 341 224 341H177M244 343H288" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round"/>
 
   <!-- Original condensed lettering. -->
-  <g aria-label="CHI 2027" transform="translate(170 368) skewX(-9) scale(1.22)" fill="none" stroke="#DF5B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <g aria-label="CHI 2027" transform="translate(171 373) skewX(-9) scale(1.22)" fill="none" stroke="#DF5B5C" stroke-width="7.1" stroke-linecap="round" stroke-linejoin="round">
     <path d="M16 3C13 0 8 0 5 2C0 5 0 15 4 19C7 22 13 22 16 19"/>
     <path d="M25 1V21M39 1V21M26 11H38"/>
     <path d="M49 1V21"/>
