@@ -6,7 +6,7 @@
 
   <g transform="translate(256 256) scale(1.39) translate(-257.5 -245)">
     <path d="M182 147Q182 139 190 139H225Q234 139 234 147V176H346Q354 176 354 184V200Q354 207 346 207H332V220C332 234 345 239 345 250C345 260 339 267 338 277Q337 289 323 295H370Q379 295 379 303V312Q379 320 370 320H181V255H144Q136 255 136 247V234Q136 225 145 225H182Z" fill="#1E3456"/>
-    <rect x="143" y="328" width="170" height="23" rx="7" fill="#E5A93B"/>
+    <rect x="143" y="323" width="170" height="28" rx="7" fill="#E5A93B"/>
 
     <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
       <path d="M194 157H219M194 174H218M196 197H339M150 242H205M193 263H207M193 282H207M306 225H319M207 309H363"/>
