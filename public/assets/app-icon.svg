@@ -1,16 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <title>Weight &amp; Rings — CHI 2027</title>
-  <desc>A cantilevered building with a right-facing profile, growth rings and a falling stream.</desc>
+  <desc>A cantilevered building with growth rings, a subtle profile and a falling stream.</desc>
+  <defs>
+    <linearGradient id="cantilever-light" x1="324" y1="290" x2="379" y2="323" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#243C66"/>
+      <stop offset=".34" stop-color="#243C66"/>
+      <stop offset=".58" stop-color="#6F646A"/>
+      <stop offset=".8" stop-color="#CB984B"/>
+      <stop offset="1" stop-color="#F4B128"/>
+    </linearGradient>
+  </defs>
 
   <path d="M0 0h512v512H0z" fill="#FFFFFF"/>
 
-  <!-- The face profile occupies the span between the two long cantilevers. -->
-  <path d="M182 147Q182 139 190 139H225Q234 139 234 147V176H346Q354 176 354 184V200Q354 207 346 207H332V217C332 225 338 229 347 234L366 244Q372 248 368 253Q365 257 356 257H342Q337 257 336 262L337 266Q344 266 346 270Q346 273 340 275Q345 277 343 281Q341 285 334 285Q334 293 323 295H370Q379 295 379 303V315Q379 323 370 323H313V337Q313 350 302 350H151Q143 350 143 343V329Q143 321 151 321H181V255H144Q136 255 136 247V234Q136 225 145 225H182Z" fill="#243C66"/>
+  <!-- One shallow inflection joins the two long cantilevers. -->
+  <path d="M182 147Q182 139 190 139H225Q234 139 234 147V176H346Q354 176 354 184V200Q354 207 346 207H332V220C332 234 345 239 345 250C345 260 339 267 338 277Q337 289 323 295H370Q379 295 379 303V315Q379 323 370 323H313V337Q313 350 302 350H151Q143 350 143 343V329Q143 321 151 321H181V255H144Q136 255 136 247V234Q136 225 145 225H182Z" fill="url(#cantilever-light)"/>
 
   <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
     <path d="M194 157H219M194 174H218" stroke-width="3.5"/>
     <path d="M196 197H339M150 242H205M207 312H363" stroke-width="5.8"/>
-    <path d="M193 263H207M193 282H207M305 226Q313 221 322 225" stroke-width="3.8"/>
+    <path d="M193 263H207M193 282H207M305 225H320" stroke-width="3.8"/>
   </g>
 
   <!-- Timber contours make a shallow curve inside the cantilever span. -->
