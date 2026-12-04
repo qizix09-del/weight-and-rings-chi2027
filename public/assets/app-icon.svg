@@ -4,9 +4,10 @@
   <defs>
     <linearGradient id="cantilever-light" x1="0" y1="350" x2="0" y2="292" gradientUnits="userSpaceOnUse">
       <stop stop-color="#F4B128"/>
-      <stop offset=".24" stop-color="#CB944B"/>
-      <stop offset=".49" stop-color="#916F64"/>
-      <stop offset=".72" stop-color="#554F69"/>
+      <stop offset=".26" stop-color="#EBAA35"/>
+      <stop offset=".54" stop-color="#D59A43"/>
+      <stop offset=".72" stop-color="#967461"/>
+      <stop offset=".87" stop-color="#554F69"/>
       <stop offset="1" stop-color="#243C66"/>
     </linearGradient>
     <!-- One shallow inflection joins the two long cantilevers. -->
