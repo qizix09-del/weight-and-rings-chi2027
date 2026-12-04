@@ -1,32 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <title>Weight &amp; Rings app icon</title>
   <defs>
-    <linearGradient id="pine" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#285747"/>
-      <stop offset="1" stop-color="#193D32"/>
+    <linearGradient id="sky" x1="65" y1="20" x2="399" y2="508" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BFDAD0"/>
+      <stop offset=".49" stop-color="#E2EEE4"/>
+      <stop offset="1" stop-color="#FBEDD4"/>
     </linearGradient>
-    <linearGradient id="stone" x2="0" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#C2B29C"/>
-      <stop offset="1" stop-color="#938571"/>
+    <radialGradient id="light">
+      <stop stop-color="#FFF9E9" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#FFF9E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="limestone" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#F4E5C7"/>
+      <stop offset="1" stop-color="#D2AC79"/>
     </linearGradient>
-    <linearGradient id="terrace" x2="0" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#FAECCF"/>
-      <stop offset="1" stop-color="#E3C58D"/>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#DAB583"/>
+      <stop offset="1" stop-color="#B68A56"/>
     </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#C1AA85"/>
+      <stop offset=".57" stop-color="#937B5D"/>
+      <stop offset="1" stop-color="#705B43"/>
+    </linearGradient>
+    <filter id="shadow" x="44" y="138" width="421" height="284" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="13" stdDeviation="12" flood-color="#594A34" flood-opacity=".22"/>
+    </filter>
+    <filter id="ground" x="49" y="336" width="399" height="100" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
   </defs>
-  <path fill="url(#pine)" d="M0 0h512v512H0z"/>
-  <rect x="167" y="102" width="72" height="265" rx="19" fill="url(#stone)"/>
-  <path d="M177 126h52m-52 51h52m-52 53h52m-52 53h52m-52 50h52" fill="none" stroke="#EBDBC7" stroke-opacity=".36" stroke-width="2"/>
-  <g fill="url(#terrace)">
-    <rect x="189" y="135" width="211" height="48" rx="14"/>
-    <rect x="111" y="214" width="174" height="44" rx="13"/>
-    <rect x="186" y="291" width="202" height="48" rx="14"/>
+  <rect x="1" y="1" width="510" height="510" rx="108" fill="url(#sky)" stroke="#EFF3E8" stroke-width="2"/>
+  <ellipse cx="327" cy="277" rx="178" ry="176" fill="url(#light)"/>
+  <g fill="none" stroke="#D49B2A">
+    <circle cx="318" cy="183" r="113" stroke-width="12"/>
+    <circle cx="318" cy="183" r="85" stroke-width="9"/>
+    <circle cx="318" cy="183" r="57" stroke-width="7"/>
   </g>
-  <g fill="none" stroke="#FFF5DD" stroke-opacity=".64" stroke-linecap="round" stroke-width="3">
-    <path d="M204 141h179M126 220h144m-69 77h170"/>
-  </g>
-  <g fill="none" stroke="#ADD2C2" stroke-linecap="round">
-    <path d="M160 386c30 12 55 11 83 0 26-10 50-9 77 0 17 6 33 7 48 1" stroke-width="8"/>
-    <path d="M189 414c17 4 34 3 54-4 24-8 43-8 64 0 12 4 22 5 30 3" stroke-opacity=".55" stroke-width="5"/>
+  <ellipse cx="249" cy="385" rx="159" ry="14" fill="#7D7150" fill-opacity=".27" filter="url(#ground)"/>
+  <g filter="url(#shadow)" stroke-linejoin="round">
+    <path d="M149 176l55-14 43 13-4 196-53 13-46-13z" fill="url(#core)" stroke="#927B5D" stroke-width="2"/>
+    <path d="M149 176l55-14 43 13-56 16z" fill="#D2BFA0"/>
+    <path d="M191 191l56-16-4 196-53 13z" fill="#786147" fill-opacity=".44"/>
+    <path d="M148 204l43 14 53-15M147 263l44 14 53-15M145 330l45 14 53-15M145 354l45 13 53-14" fill="none" stroke="#F6E6CA" stroke-opacity=".6" stroke-width="2"/>
+    <path d="M185 216l155-42 81 25v23q0 6-7 8l-159 45-70-22z" fill="url(#edge)" stroke="#AC855D" stroke-width="2"/>
+    <path d="M185 216l150-42q6-2 12 0l70 22q8 3 0 6l-157 44q-7 2-14 0l-58-19q-11-4-3-11z" fill="url(#limestone)" stroke="#EFD9B2" stroke-width="2"/>
+    <path d="M80 269l115-31 55 18v24q0 5-6 7l-110 31-54-17z" fill="url(#edge)" stroke="#AD865C" stroke-width="2"/>
+    <path d="M81 268l111-30q5-2 10 0l44 14q9 3 0 6l-109 30q-5 1-10 0l-45-14q-8-3-1-6z" fill="url(#limestone)" stroke="#EFD9B2" stroke-width="2"/>
+    <path d="M171 330l148-41 88 26v24q0 6-7 8l-152 43-77-24z" fill="url(#edge)" stroke="#AC855D" stroke-width="2"/>
+    <path d="M174 329l140-39q6-2 13 0l75 23q8 3 0 6l-149 42q-7 2-14 0l-66-21q-10-3 1-11z" fill="url(#limestone)" stroke="#EFD9B2" stroke-width="2"/>
   </g>
 </svg>

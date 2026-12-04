@@ -92,14 +92,13 @@ The WCAG 2.1 AA checks covered keyboard operation, visible focus, dialog names a
 
 For the current palette, the conservative lower bound for pine text on each full gradient is 9.11:1 at dawn, 8.88:1 in the morning, 9.52:1 at noon, 8.69:1 in the afternoon and 7.92:1 in the evening (rounded). This calculation uses the darker endpoint for each RGB channel independently. The evening phase starts at 17:30 and covers 20:45 and midnight.
 
-To repeat the keyboard and resizing checks, start the production preview above. Install Python 3, the Python `playwright` package and Google Chrome, then run:
+To repeat the routing, scheduling, keyboard and resizing checks, install Python 3, the Python `playwright` package and Google Chrome, then run:
 
 ```sh
-python3 tests/accessibility.py --url http://127.0.0.1:4327/
-python3 tests/submission.py --url http://127.0.0.1:4327/
+npm test
 ```
 
-The test uses a temporary Chrome profile and changes zoom only in that profile.
+The test command builds and serves a temporary production preview, then runs both browser suites. Set `PYTHON` to the interpreter path if Playwright is installed in a virtual environment. Resizing tests use a temporary Chrome profile.
 
 ## Deploy and share
 
@@ -116,7 +115,7 @@ Use the [512 × 512 application PNG](https://qizix09-del.github.io/weight-and-ri
 
 Programme data © ACM CHI 2027, licensed under CC BY-NC-SA 4.0. Historical reference data and its cached transformations retain this licence. The 2027 planner contains authored examples. [Competition data licence](https://chidigitalexperience.org/data/LICENCE)
 
-Weight & Rings is an independent student prototype inspired by Western Pennsylvania architecture. It has no affiliation with Fallingwater or the Western Pennsylvania Conservancy.
+An independent student prototype inspired by the cantilevered architecture of Western Pennsylvania; not affiliated with any landmark or foundation. It has no affiliation with Fallingwater or the Western Pennsylvania Conservancy.
 
 Slow Shelf miniatures pair a paper figure with the Three Sisters suspension bridges, a workshop table with crossed steel trusses, and a poster display with a curved Phipps glasshouse roof.
 
