@@ -1,46 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <title>Weight &amp; Rings — CHI 2027</title>
-  <desc>A cantilevered building with growth rings, a subtle profile and a falling stream.</desc>
-  <defs>
-    <linearGradient id="cantilever-light" x1="0" y1="350" x2="0" y2="292" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F4B128"/>
-      <stop offset=".26" stop-color="#EBAA35"/>
-      <stop offset=".54" stop-color="#D59A43"/>
-      <stop offset=".72" stop-color="#967461"/>
-      <stop offset=".87" stop-color="#554F69"/>
-      <stop offset="1" stop-color="#243C66"/>
-    </linearGradient>
-    <!-- One shallow inflection joins the two long cantilevers. -->
-    <path id="elevation" d="M182 147Q182 139 190 139H225Q234 139 234 147V176H346Q354 176 354 184V200Q354 207 346 207H332V220C332 234 345 239 345 250C345 260 339 267 338 277Q337 289 323 295H370Q379 295 379 303V315Q379 323 370 323H313V337Q313 350 302 350H151Q143 350 143 343V329Q143 321 151 321H181V255H144Q136 255 136 247V234Q136 225 145 225H182Z"/>
-  </defs>
+  <title>Weight &amp; Rings</title>
+  <desc>Navy cantilevered terraces form a quiet side profile above a gold foundation. A growth ring and a stream are carved into the two shapes.</desc>
 
   <path d="M0 0h512v512H0z" fill="#FFFFFF"/>
 
-  <use href="#elevation" fill="url(#cantilever-light)"/>
+  <g transform="translate(256 256) scale(1.39) translate(-257.5 -245)">
+    <path d="M182 147Q182 139 190 139H225Q234 139 234 147V176H346Q354 176 354 184V200Q354 207 346 207H332V220C332 234 345 239 345 250C345 260 339 267 338 277Q337 289 323 295H370Q379 295 379 303V312Q379 320 370 320H181V255H144Q136 255 136 247V234Q136 225 145 225H182Z" fill="#1E3456"/>
+    <rect x="143" y="328" width="170" height="23" rx="7" fill="#E5A93B"/>
 
-  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M194 157H219M194 174H218" stroke-width="3.5"/>
-    <path d="M196 197H339M150 242H205M207 312H363" stroke-width="5.8"/>
-    <path d="M193 263H207M193 282H207M305 225H320" stroke-width="3.8"/>
-  </g>
+    <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M194 157H219M194 174H218M196 197H339M150 242H205M193 263H207M193 282H207M306 225H319M207 309H363"/>
+      <path d="M162 341H220C231 341 237 336 248 336H291"/>
+    </g>
 
-  <!-- Timber contours make a shallow curve inside the cantilever span. -->
-  <g fill="none" stroke="#F4B128" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M327 250H288C278 250 277 242 276 234C273 218 261 209 247 210C230 212 220 226 220 242C220 258 232 269 245 270" stroke-width="6"/>
-    <path d="M233 244C232 232 241 222 250 222C259 222 266 231 265 240C264 249 257 254 250 254" stroke-width="4.8"/>
-    <path d="M242 240C242 236 246 232 250 233C254 234 255 238 253 241" stroke-width="4.3"/>
-  </g>
-
-  <path d="M269 325C267 331 261 333 251 335C241 337 234 341 224 341H177M244 343H288" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round"/>
-
-  <!-- Original condensed lettering. -->
-  <g aria-label="CHI 2027" transform="translate(171 373) skewX(-9) scale(1.22)" fill="none" stroke="#DF5B5C" stroke-width="7.1" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M16 3C13 0 8 0 5 2C0 5 0 15 4 19C7 22 13 22 16 19"/>
-    <path d="M25 1V21M39 1V21M26 11H38"/>
-    <path d="M49 1V21"/>
-    <path d="M64 5C65 0 76 0 77 5C78 9 74 12 70 15L64 21H78"/>
-    <path d="M93 1C99 1 101 5 101 11C101 17 99 21 93 21C87 21 85 17 85 11C85 5 87 1 93 1Z"/>
-    <path d="M109 5C110 0 121 0 122 5C123 9 119 12 115 15L109 21H123"/>
-    <path d="M130 1H146L136 21"/>
+    <g fill="none" stroke="#E5A93B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M327 250H288C278 250 277 242 276 234C273 218 261 209 247 210C230 212 220 226 220 242C220 258 232 269 245 270"/>
+      <path d="M233 244C232 232 241 222 250 222C259 222 266 231 265 240C264 249 257 254 250 254"/>
+      <path d="M242 240C242 236 246 232 250 233C254 234 255 238 253 241"/>
+    </g>
   </g>
 </svg>
